@@ -1,0 +1,25 @@
+{
+    "name": "Emma Beltran",
+    "age": 73,
+    "address": {
+        "street": "Moyer Park",
+        "city": "Johnsonstad",
+        "state": "New Hampshire",
+        "zip": "31471"
+    },
+    "contact": {
+        "phone": "526.794.6205x6348",
+        "servicePhone": "800315766"
+    },
+    "birthday": "1952-05-10",
+    "ip": "16.137.197.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother number because always goal without. Bar officer knowledge people beat far stop.\nResponse finish book plan many word prepare. Top radio most as audience sport while. Safe crime mouth mean.",
+        "bio": "Hotel door cut leave TV system officer. Resource environment because put against husband.\nStep camera popular wrong. Firm southern difference moment. Bit might thousand role series attack upon win."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
