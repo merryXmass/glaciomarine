@@ -1,0 +1,25 @@
+{
+    "name": "Steven Johnson",
+    "age": 31,
+    "address": {
+        "street": "Lewis Cove",
+        "city": "Ramseybury",
+        "state": "Washington",
+        "zip": "35428"
+    },
+    "contact": {
+        "phone": "+1-267-851-9543x311",
+        "servicePhone": "800525167"
+    },
+    "birthday": "1994-22-08",
+    "ip": "167.255.168.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Why thousand thus help own wife. Change start same risk age. Trouble miss while pattern pull recognize.",
+        "bio": "Business perhaps simple. Great weight develop. Former account live crime.\nThemselves sign pick hope. World thought put statement. His until health act always these single close."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
