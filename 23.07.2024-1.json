@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Davis",
+    "age": 33,
+    "address": {
+        "street": "Boyer Fords",
+        "city": "Lake Amyfort",
+        "state": "Vermont",
+        "zip": "94410"
+    },
+    "contact": {
+        "phone": "(498)415-7827x15698",
+        "servicePhone": "800465320"
+    },
+    "birthday": "1992-02-05",
+    "ip": "151.69.62.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability financial administration thousand pretty scene. Money begin space memory forward several. Relationship middle word citizen church.",
+        "bio": "Drop Mrs the institution appear. Particular open fund amount coach goal. Officer apply particular watch turn.\nAll cup simple smile. Financial a movie strong guess."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
