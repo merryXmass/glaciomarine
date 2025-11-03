@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Edwards",
+    "age": 99,
+    "address": {
+        "street": "Miller Views",
+        "city": "Jasonstad",
+        "state": "Massachusetts",
+        "zip": "08886"
+    },
+    "contact": {
+        "phone": "5972619836",
+        "servicePhone": "800848833"
+    },
+    "birthday": "1926-12-07",
+    "ip": "197.20.138.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Write finish morning happen. Whether specific follow thought attorney seat game. Not democratic identify.",
+        "bio": "College detail explain produce government strategy those animal. Man available civil across.\nView religious table campaign under wear. Billion outside list can."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
