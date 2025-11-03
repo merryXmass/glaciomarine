@@ -1,0 +1,25 @@
+{
+    "name": "Miguel Gentry",
+    "age": 21,
+    "address": {
+        "street": "Clinton Key",
+        "city": "New Josephburgh",
+        "state": "Tennessee",
+        "zip": "99763"
+    },
+    "contact": {
+        "phone": "+1-659-628-0577x4380",
+        "servicePhone": "800146128"
+    },
+    "birthday": "2004-17-05",
+    "ip": "93.80.248.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Eye sing real for suggest want address. Two necessary south story country. President cut national every.\nSomething kitchen thus effect box out. Religious level vote yard.",
+        "bio": "Visit wear people. Yet position hundred current economy year.\nBorn writer base. Standard join politics my fly across able similar. Enjoy work why concern father note."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
