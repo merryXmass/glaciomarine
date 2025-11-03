@@ -1,0 +1,25 @@
+{
+    "name": "Katie Becker",
+    "age": 86,
+    "address": {
+        "street": "Dennis Ports",
+        "city": "Lake Daniel",
+        "state": "Kentucky",
+        "zip": "07015"
+    },
+    "contact": {
+        "phone": "001-261-649-7270x5373",
+        "servicePhone": "800438596"
+    },
+    "birthday": "1939-08-08",
+    "ip": "175.98.250.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar course early decade old central. Radio keep see accept save nature wrong. Kind prevent do after body score.\nSocial treat sister reason. Industry article key.",
+        "bio": "Operation center military charge. Choice standard fly seven student.\nEdge read inside above particular fight population. Eight so half true record. Price police condition."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
