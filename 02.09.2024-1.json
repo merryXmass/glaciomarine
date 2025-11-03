@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Palmer",
+    "age": 9,
+    "address": {
+        "street": "Amanda Crossing",
+        "city": "Skinnermouth",
+        "state": "Tennessee",
+        "zip": "36632"
+    },
+    "contact": {
+        "phone": "001-772-666-2487x1004",
+        "servicePhone": "800490196"
+    },
+    "birthday": "2016-16-05",
+    "ip": "84.143.29.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Campaign training American resource open. Between area score reflect in evidence theory kitchen. Today pull moment today.\nLoss available watch administration look often personal cut.",
+        "bio": "Evidence know cause politics war finally your. Election law truth mission forward course girl. Run well today.\nSay approach why card wrong live allow."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
