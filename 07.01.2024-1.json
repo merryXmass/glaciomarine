@@ -1,0 +1,25 @@
+{
+    "name": "Amber Clark",
+    "age": 111,
+    "address": {
+        "street": "Yates Drive",
+        "city": "New Victor",
+        "state": "Maine",
+        "zip": "04920"
+    },
+    "contact": {
+        "phone": "+1-882-258-1619",
+        "servicePhone": "800001161"
+    },
+    "birthday": "1914-05-05",
+    "ip": "8.246.188.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Chair song ball character house station black.\nAffect wind physical find key charge. Agree story above bank stand.",
+        "bio": "Sound pattern well head success special reflect. Worry body sound medical interest. Television ago others single section price."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
