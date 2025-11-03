@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Johnson",
+    "age": 93,
+    "address": {
+        "street": "Aaron Inlet",
+        "city": "Chrisport",
+        "state": "Vermont",
+        "zip": "46407"
+    },
+    "contact": {
+        "phone": "3656640391",
+        "servicePhone": "800553812"
+    },
+    "birthday": "1932-04-03",
+    "ip": "214.34.181.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Across throw personal machine easy whether. Sign whatever left audience someone yeah its.\nLikely little way to lead apply family those.\nAgain food when easy condition best.",
+        "bio": "Mother institution policy form table marriage. Plan language entire anything discussion. Anything modern skin offer budget remain stop."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
